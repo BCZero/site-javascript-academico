@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Site acadêmico sobre JavaScript, a linguagem que dá vida à Web.">
+  <title>JavaScript | A linguagem que dá vida à Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="topo">
+    <nav class="navbar container" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="JS Lab - Voltar ao início">
+        <span class="brand-mark">JS</span>
+        <span class="brand-text">JS<span>Lab</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button"
+        aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#conceito">Conceito</a>
+        <a href="#historia">História</a>
+        <a href="#importancia">Importância</a>
+        <a href="#vantagens">Análise</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#exemplos">Exemplos</a>
+        <a class="nav-cta" href="#laboratorio">Laboratório</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow"><span></span> Tecnologia que transforma ideias</p>
+          <h1>JavaScript:<br><strong>a linguagem que dá<br>vida à Web.</strong></h1>
+          <p class="hero-description">
+            Por trás de cada clique, animação e experiência interativa existe uma
+            linguagem capaz de transformar páginas estáticas em aplicações completas.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#conceito">Começar jornada <span>↓</span></a>
+            <a class="button button-secondary" href="#laboratorio">Testar na prática</a>
+          </div>
+          <ul class="hero-stats" aria-label="Resumo sobre JavaScript">
+            <li><strong>1995</strong><span>Ano de criação</span></li>
+            <li><strong>+25 mi</strong><span>Desenvolvedores</span></li>
+            <li><strong>Web</strong><span>Desktop e mobile</span></li>
+          </ul>
+        </div>
+
+        <div class="code-window" aria-label="Exemplo visual de código JavaScript">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span>app.js</span>
+            <span class="window-status">● Online</span>
+          </div>
+          <pre><code><span class="code-comment">// A Web ganha vida aqui</span>
+<span class="code-purple">const</span> web = {
+  linguagem: <span class="code-yellow">'JavaScript'</span>,
+  poder: <span class="code-yellow">'ilimitado'</span>,
+  criarExperiencia() {
+    <span class="code-purple">return</span> <span class="code-yellow">'interatividade'</span>;
+  }
+};
+
+web.<span class="code-blue">criarExperiencia</span>();
+<span class="code-comment">// → "interatividade"</span></code></pre>
+          <div class="code-footer">
+            <span>Ln 10, Col 29</span>
+            <span>UTF-8&nbsp;&nbsp; JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="tech-strip" aria-label="Tecnologias relacionadas">
+        <div class="container">
+          <span>HTML</span><i></i><span>CSS</span><i></i><strong>JAVASCRIPT</strong><i></i>
+          <span>NODE.JS</span><i></i><span>REACT</span><i></i><span>WEB APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="conceito">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-number">01 — FUNDAMENTOS</p>
+            <h2>O que é <span>JavaScript?</span></h2>
+          </div>
+          <p>
+            Uma linguagem de programação criada para tornar a Web dinâmica,
+            inteligente e capaz de responder às ações do usuário.
+          </p>
+        </div>
+
+        <div class="concept-grid">
+          <article class="definition-card reveal">
+            <span class="card-label">DEFINIÇÃO</span>
+            <div class="definition-icon" aria-hidden="true">{&nbsp;}</div>
+            <h3>A camada de comportamento</h3>
+            <p>
+              Se o <strong>HTML</strong> organiza o conteúdo e o <strong>CSS</strong>
+              cuida da aparência, o JavaScript define o que acontece: cliques,
+              validações, animações, cálculos e muito mais.
+            </p>
+          </article>
+
+          <div class="layers reveal">
+            <article class="layer-card html-layer">
+              <span class="layer-number">01</span>
+              <div><span class="mini-icon">&lt;/&gt;</span><h3>HTML</h3></div>
+              <p>Estrutura</p>
+              <small>O esqueleto da página</small>
+            </article>
+            <article class="layer-card css-layer">
+              <span class="layer-number">02</span>
+              <div><span class="mini-icon">#</span><h3>CSS</h3></div>
+              <p>Estilo</p>
+              <small>Cores, formas e layout</small>
+            </article>
+            <article class="layer-card js-layer">
+              <span class="layer-number">03</span>
+              <div><span class="mini-icon">JS</span><h3>JavaScript</h3></div>
+              <p>Comportamento</p>
+              <small>Interação e inteligência</small>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="introducao">
+      <div class="container intro-grid">
+        <div class="intro-copy reveal">
+          <p class="section-number">02 — INTRODUÇÃO</p>
+          <h2>Uma linguagem,<br><span>muitas possibilidades.</span></h2>
+          <p>
+            JavaScript é uma linguagem de alto nível interpretada pelos navegadores.
+            Isso significa que podemos escrever instruções claras e ver o resultado
+            imediatamente, sem um processo complicado de compilação.
+          </p>
+          <p>
+            Hoje, ela ultrapassou os limites do navegador e também é usada para criar
+            servidores, aplicativos para celular, programas de computador e jogos.
+          </p>
+          <div class="info-note">
+            <strong>JavaScript não é Java.</strong>
+            <span>Apesar dos nomes parecidos, são linguagens diferentes.</span>
+          </div>
+        </div>
+        <div class="possibilities-grid reveal">
+          <article><span>01</span><div class="possibility-icon">WEB</div><h3>Sites interativos</h3><p>Menus, formulários e animações.</p></article>
+          <article><span>02</span><div class="possibility-icon">APP</div><h3>Aplicativos</h3><p>Soluções mobile e desktop.</p></article>
+          <article><span>03</span><div class="possibility-icon">API</div><h3>Servidores</h3><p>APIs e sistemas com Node.js.</p></article>
+          <article><span>04</span><div class="possibility-icon">GAME</div><h3>Jogos</h3><p>Experiências 2D e 3D na Web.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="historia">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="section-number">03 — LINHA DO TEMPO</p>
+            <h2>Uma história de <span>evolução.</span></h2>
+          </div>
+          <p>De uma criação feita em poucos dias a uma das tecnologias mais usadas do mundo.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-year">1995</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card"><span>O INÍCIO</span><h3>Criada em 10 dias</h3><p>Brendan Eich desenvolve a linguagem na Netscape. Primeiro ela se chamou Mocha, depois LiveScript.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-year">1997</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card"><span>PADRONIZAÇÃO</span><h3>Nasce o ECMAScript</h3><p>A linguagem ganha um padrão oficial para funcionar de maneira consistente em diferentes navegadores.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-year">2009</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card"><span>NOVOS CAMINHOS</span><h3>Node.js chega ao servidor</h3><p>JavaScript deixa de ser apenas uma linguagem do navegador e passa a atuar no back-end.</p></div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-year">2015+</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-card"><span>ERA MODERNA</span><h3>Evolução contínua</h3><p>Novas versões anuais trazem recursos que tornam o código mais claro, poderoso e produtivo.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section importance-section" id="importancia">
+      <div class="container">
+        <div class="importance-title reveal">
+          <p class="section-number">04 — IMPACTO</p>
+          <h2>Por que JavaScript é<br><span>tão importante?</span></h2>
+          <p>Ele conecta pessoas, serviços e informações em praticamente todos os cantos da internet.</p>
+        </div>
+        <div class="importance-grid">
+          <article class="impact-card featured reveal">
+            <span class="impact-index">01</span>
+            <div class="impact-symbol">WWW</div>
+            <h3>Está em todos os navegadores</h3>
+            <p>É a única linguagem de programação executada nativamente pelos principais navegadores modernos.</p>
+          </article>
+          <article class="impact-card reveal">
+            <span class="impact-index">02</span>
+            <div class="impact-symbol">UX</div>
+            <h3>Cria experiências melhores</h3>
+            <p>Oferece respostas rápidas e interfaces que parecem naturais para o usuário.</p>
+          </article>
+          <article class="impact-card reveal">
+            <span class="impact-index">03</span>
+            <div class="impact-symbol">&lt;/&gt;</div>
+            <h3>Possui grande comunidade</h3>
+            <p>Milhões de pessoas compartilham conhecimento, ferramentas e soluções.</p>
+          </article>
+          <article class="impact-card reveal">
+            <span class="impact-index">04</span>
+            <div class="impact-symbol">↗</div>
+            <h3>Abre portas profissionais</h3>
+            <p>É uma das competências mais procuradas no mercado de tecnologia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section analysis-section" id="vantagens">
+      <div class="container">
+        <div class="center-heading">
+          <p class="section-number">05 & 06 — ANÁLISE</p>
+          <h2>Dois lados da <span>mesma linguagem.</span></h2>
+          <p>Como toda tecnologia, JavaScript possui pontos fortes e desafios.</p>
+        </div>
+        <div class="pros-cons">
+          <article class="analysis-card pros reveal">
+            <div class="analysis-header"><span>+</span><div><small>PONTOS FORTES</small><h3>Vantagens</h3></div></div>
+            <ul>
+              <li><span>✓</span><div><strong>Velocidade</strong><p>Executa diretamente no navegador e responde rapidamente.</p></div></li>
+              <li><span>✓</span><div><strong>Versatilidade</strong><p>Atua no front-end, back-end, mobile, desktop e jogos.</p></div></li>
+              <li><span>✓</span><div><strong>Fácil para começar</strong><p>Basta um navegador e um editor de texto para praticar.</p></div></li>
+              <li><span>✓</span><div><strong>Grande ecossistema</strong><p>Conta com vasta documentação e uma comunidade ativa.</p></div></li>
+            </ul>
+          </article>
+          <article class="analysis-card cons reveal" id="desvantagens">
+            <div class="analysis-header"><span>!</span><div><small>PONTOS DE ATENÇÃO</small><h3>Desvantagens</h3></div></div>
+            <ul>
+              <li><span>!</span><div><strong>Segurança</strong><p>O código no navegador é visível e exige cuidados extras.</p></div></li>
+              <li><span>!</span><div><strong>Compatibilidade</strong><p>Alguns recursos podem variar entre navegadores antigos.</p></div></li>
+              <li><span>!</span><div><strong>Erros em tempo de execução</strong><p>Certos problemas aparecem apenas quando o programa roda.</p></div></li>
+              <li><span>!</span><div><strong>Ecossistema acelerado</strong><p>Novas ferramentas surgem rápido e exigem aprendizado contínuo.</p></div></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark curiosities-section" id="curiosidades">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <div><p class="section-number">07 — VOCÊ SABIA?</p><h2>Curiosidades que<br><span>surpreendem.</span></h2></div>
+          <p>Alguns fatos rápidos que ajudam a entender a presença do JavaScript no mundo digital.</p>
+        </div>
+        <div class="curiosity-grid">
+          <article class="curiosity-card reveal"><span class="big-number">10</span><small>DIAS</small><h3>Criação relâmpago</h3><p>A primeira versão da linguagem foi desenvolvida por Brendan Eich em apenas dez dias.</p></article>
+          <article class="curiosity-card yellow-card reveal"><span class="big-number">JS</span><small>NOME POPULAR</small><h3>JavaScript ≠ Java</h3><p>O nome foi uma decisão de marketing. As duas linguagens têm propósitos e estruturas diferentes.</p></article>
+          <article class="curiosity-card reveal"><span class="big-number">∞</span><small>POSSIBILIDADES</small><h3>Até no espaço</h3><p>JavaScript já foi usado em robôs, satélites, dispositivos inteligentes e projetos científicos.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section examples-section" id="exemplos">
+      <div class="container">
+        <div class="center-heading">
+          <p class="section-number">08 — EXEMPLOS</p>
+          <h2>Três tecnologias, <span>uma experiência.</span></h2>
+          <p>Veja como HTML, CSS e JavaScript trabalham juntos em uma página.</p>
+        </div>
+        <div class="code-tabs" role="tablist" aria-label="Exemplos de código">
+          <button class="code-tab active" type="button" data-code="html" role="tab" aria-selected="true">HTML</button>
+          <button class="code-tab" type="button" data-code="css" role="tab" aria-selected="false">CSS</button>
+          <button class="code-tab" type="button" data-code="javascript" role="tab" aria-selected="false">JAVASCRIPT</button>
+        </div>
+        <div class="example-browser reveal">
+          <div class="example-code">
+            <div class="file-title"><span id="codeFileName">index.html</span><button class="copy-button" id="copyCode" type="button">Copiar código</button></div>
+            <pre><code id="codeExample"></code></pre>
+          </div>
+          <div class="example-preview">
+            <span class="preview-label">RESULTADO</span>
+            <div class="preview-box">
+              <h3>Olá, mundo!</h3>
+              <p id="demoText">JavaScript torna a Web interativa.</p>
+              <button id="demoButton" type="button">Clique aqui</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section lab-section" id="laboratorio">
+      <div class="container">
+        <div class="lab-heading">
+          <div><p class="section-number">LABORATÓRIO JAVASCRIPT</p><h2>Agora é sua vez de <span>interagir.</span></h2></div>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">
+            <span class="theme-icon">☼</span>
+            <span class="theme-label">Tema claro</span>
+          </button>
+        </div>
+
+        <div class="lab-grid">
+          <article class="lab-card counter-card reveal">
+            <div class="lab-card-title"><span>01</span><div><small>EXPERIMENTO</small><h3>Contador</h3></div></div>
+            <p>Manipule um valor usando eventos de clique.</p>
+            <div class="counter-value" id="counterValue" aria-live="polite">0</div>
+            <div class="counter-controls">
+              <button id="decreaseButton" type="button" aria-label="Diminuir contador">−</button>
+              <button class="reset-button" id="resetButton" type="button">Zerar</button>
+              <button id="increaseButton" type="button" aria-label="Aumentar contador">+</button>
+            </div>
+          </article>
+
+          <article class="lab-card quiz-card reveal">
+            <div class="lab-card-title"><span>02</span><div><small>DESAFIO</small><h3>Quiz rápido</h3></div></div>
+            <div id="quizContent">
+              <div class="quiz-progress"><span id="quizStep">PERGUNTA 1 DE 3</span><div><i id="quizProgressBar"></i></div></div>
+              <h4 id="quizQuestion"></h4>
+              <div class="quiz-options" id="quizOptions"></div>
+              <button class="quiz-next" id="quizNext" type="button" disabled>Próxima pergunta</button>
+            </div>
+            <div class="quiz-result" id="quizResult" hidden>
+              <span class="result-score" id="resultScore">0/3</span>
+              <h4 id="resultTitle">Resultado</h4>
+              <p id="resultMessage"></p>
+              <button class="quiz-next" id="restartQuiz" type="button">Tentar novamente</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conclusion-section" id="conclusao">
+      <div class="container conclusion-content reveal">
+        <p class="section-number">09 — CONCLUSÃO</p>
+        <h2>JavaScript não apenas<br>faz parte da Web.<br><span>Ele faz a Web acontecer.</span></h2>
+        <p>
+          Aprender JavaScript é compreender como as experiências digitais são
+          construídas e ganhar uma ferramenta poderosa para transformar ideias em realidade.
+        </p>
+        <a class="button button-primary" href="#inicio">Revisar conteúdo <span>↑</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#inicio"><span class="brand-mark">JS</span><span class="brand-text">JS<span>Lab</span></span></a>
+      <p>Projeto acadêmico • JavaScript: a linguagem que dá vida à Web</p>
+      <p>Feito com <strong>HTML + CSS + JS</strong></p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Voltar ao topo">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
